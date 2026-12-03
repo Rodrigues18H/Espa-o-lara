@@ -15,9 +15,9 @@ body{
 }
 header{
     background-color: #a5aafb49;
-    max-width: 1400px;
+    width: 100%;
     padding: 5px;
-    margin: 0 auto;
+    box-sizing: border-box;
     border-bottom: solid 3px rgba(241, 112, 13, 0.887);
 }
 nav{
