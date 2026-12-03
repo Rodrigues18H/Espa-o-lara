@@ -20,13 +20,13 @@ O projeto é estático e não requer instalação de dependências. Os formulár
 
 ## Como executar
 
-Abra `html/index.html` num navegador. Também pode abrir a pasta do projeto no Visual Studio Code e usar uma extensão como Live Server.
+Abra `index.html` na raiz do projeto num navegador. Também pode abrir a pasta do projeto no Visual Studio Code e usar uma extensão como Live Server.
 
 ## Estrutura principal
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `html/index.html` / `css/index.css` | Página inicial e estilos |
+| `index.html` / `css/index.css` | Página inicial e estilos |
 | `html/hospedagen 1.html` / `css/hospedagem 1.css` | Informações sobre os quartos |
 | `html/disponibilidade.html` / `css/disponibilidade.css` | Quartos e data consultada |
 | `html/serviços.html` / `css/serviços.css` | Serviços do hotel |
