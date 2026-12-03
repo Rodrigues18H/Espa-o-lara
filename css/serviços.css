@@ -1,14 +1,14 @@
 *{
     margin: 0%;
     padding: 0%;
-    box-sizing: border-box;
 }
 body{
-    background-color: white;
-    font-family: Arial, Helvetica, sans-serif
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(252, 250, 239);
 }
+
 #main{
-    background-image: url(Lobby-Entrance-1-1536x1024.jpg);
+    background-image: url(../imagens/imagens_de_fundo/restaurante.jpeg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -59,46 +59,112 @@ nav > ul > li >a:hover{
     background-color: rgba(0, 106, 255, 0.734);
     color: rgb(249, 231, 152);
 }
-header img{
+#logo img{
     border-radius: 50px;
     margin-right: 10px;
 } 
-#main > #titulo{
-    color: white;
+#main{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, 
+    Verdana, sans-serif;
+    flex-grow: 1;
+}
+#main > #index-div{
+    color: rgb(255, 248, 229);
     margin: auto;
     width: 80%;
-    margin-top: 250px;
+    margin-top: 200px;
     margin-bottom: 10px;
     text-align: center;
 }
-#main h1{
+#index-div > h1{
     font-size: 50px;
     font-weight: normal;
 }
 
-#historia{
-    background-color: rgb(252, 250, 239);
-    padding: 20px;
+.fio2{
+    width: 320px;
+    border: solid 1px rgba(250, 162, 74, 0.76);
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 30px; 
 }
-#historia h2{
-    text-align: center;
-    padding: 10px;
+.fio{
+    width: 130px;
+    border: solid 1px rgba(250, 162, 74, 0.76);
+    margin: auto;
+    margin-bottom: 20px;
+}
+.h22{
+    font-family: Arial, Helvetica, sans-serif;
     font-weight: normal;
-    font-size: 35px;
-    margin-top: 30px;
+    font-size: 33px;
+    text-align: center;
+    margin: 10px;
+    margin-top: 38px;
+    color: rgb(52, 52, 52);
 }
-#historia #fio{
-    width: 270px;
-    border: solid 1px rgba(250, 162, 74, 0.823);
-    margin: 5px auto;
-    margin-bottom: 30px;
+.h33{ 
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 27px;
+    text-align: center;
+    margin: 10px;
+    margin-top: 35px;
 }
-#historia p{
-    text-indent: 50px;
-    margin-bottom: 3px;
-    line-height: 25px;
+
+.p_secao{
+    margin: 10px;
+}
+.p_secao #restaurantes #primeiro, #segundo, #terceiro{
+    width: 410px;
+    margin: 5px;
+    box-shadow: 0px 0px 4px 0px rgb(74, 74, 74);
+    height: 720px;
+}
+
+#restaurantes p{
     padding: 15px;
     text-align: justify;
+    line-height: 22px;
+    color: rgb(78, 78, 78);
+}
+.p_secao #restaurantes img{
+    width: 100%;
+    height: 330px;
+    transition-duration: 0.3s;
+}
+.p_secao #restaurantes img:hover{
+    transform: scale(1.1);
+    border-radius: 20px;
+}
+#restaurantes{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#s_secao img{
+    width: 600px;
+    height: 400px;
+    margin-bottom: 0px;
+}
+#s_secao .piscina{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 95%;
+    box-shadow: 0px 0px 5px 0px rgb(47, 47, 47);
+    margin: 5px auto;
+    padding: 3px;
+    margin-bottom: 15px;
+}
+#s_secao .piscina p{
+    padding: 15px;
+    text-align: justify;
+    line-height: 22px;
+    color: rgb(66, 66, 66);
+    margin: 3px;
+    text-indent: 30px;
 }
 
 footer{
@@ -122,12 +188,12 @@ footer{
 #foot ul{
     list-style: none;
 }
-#foot ul li{
-    line-height: 25px;
-}
 #foot #redes #ulp{
     columns: 2;
  }
+#foot ul li{
+    line-height: 25px;
+}
 #foot a{
     color: inherit;
     text-decoration: none;
@@ -140,7 +206,7 @@ footer{
     border-radius: 4px;
 }
 footer p{
-    background-color: rgba(51, 78, 255, 0.79);
+    background-color: rgba(42, 65, 214, 0.753);
     padding: 14px;
     color: white;
     text-align: center;

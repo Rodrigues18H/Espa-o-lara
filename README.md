@@ -20,17 +20,17 @@ O projeto é estático e não requer instalação de dependências. Os formulár
 
 ## Como executar
 
-Abra `index.html` num navegador. Também pode abrir a pasta do projeto no Visual Studio Code e usar uma extensão como Live Server.
+Abra `html/index.html` num navegador. Também pode abrir a pasta do projeto no Visual Studio Code e usar uma extensão como Live Server.
 
 ## Estrutura principal
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `index.html` / `index.css` | Página inicial e estilos |
-| `hospedagen 1.html` / `hospedagem 1.css` | Informações sobre os quartos |
-| `disponibilidade.html` / `disponibilidade.css` | Quartos e data consultada |
-| `serviços.html` / `serviços.css` | Serviços do hotel |
-| `reserva.html` / `reserva.css` | Formulário de reserva |
-| `contato.html` / `contato.css` | Informações e formulário de contacto |
-| `sobre.html` / `sobre.css` | História e apresentação do hotel |
-| `imagens de hotel/`, `imagensdequartos/`, `piscina/`, `restaurante imagens/`, `imagens_de_fundo/`, `logo/` | Imagens e recursos visuais |
+| `html/index.html` / `css/index.css` | Página inicial e estilos |
+| `html/hospedagen 1.html` / `css/hospedagem 1.css` | Informações sobre os quartos |
+| `html/disponibilidade.html` / `css/disponibilidade.css` | Quartos e data consultada |
+| `html/serviços.html` / `css/serviços.css` | Serviços do hotel |
+| `html/reserva.html` / `css/reserva.css` | Formulário de reserva |
+| `html/contato.html` / `css/contato.css` | Informações e formulário de contacto |
+| `html/sobre.html` / `css/sobre.css` | História e apresentação do hotel |
+| `imagens/` | Imagens do hotel, quartos, piscina, restaurante, fundos e logótipo |
