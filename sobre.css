@@ -1,0 +1,152 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif
+}
+#main{
+    background-image: url(Lobby-Entrance-1-1536x1024.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+header{
+    background-color: #a5aafb49;
+    max-width: 1400px;
+    padding: 5px;
+    margin: 0 auto;
+    border-bottom: solid 3px rgba(241, 112, 13, 0.887);
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+}
+nav > #logo{
+    font-size: 38px;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgba(255, 229, 83, 0.896);
+    margin: 3px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+}
+nav > ul{
+    list-style: none;
+}
+nav > ul > li{
+    display: inline-block;
+}
+nav > ul > li > a{
+    text-decoration: none;
+    padding: 10px;
+    margin: 3px;
+    border-radius: 9px;
+    transition-duration: 0.8s;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav > ul > li >a:hover{
+    background-color: rgba(0, 106, 255, 0.734);
+    color: rgb(249, 231, 152);
+}
+header img{
+    border-radius: 50px;
+    margin-right: 10px;
+} 
+#main > #titulo{
+    color: white;
+    margin: auto;
+    width: 80%;
+    margin-top: 250px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+#main h1{
+    font-size: 50px;
+    font-weight: normal;
+}
+
+#historia{
+    background-color: rgb(252, 250, 239);
+    padding: 20px;
+}
+#historia h2{
+    text-align: center;
+    padding: 10px;
+    font-weight: normal;
+    font-size: 35px;
+    margin-top: 30px;
+}
+#historia #fio{
+    width: 270px;
+    border: solid 1px rgba(250, 162, 74, 0.823);
+    margin: 5px auto;
+    margin-bottom: 30px;
+}
+#historia p{
+    text-indent: 50px;
+    margin-bottom: 3px;
+    line-height: 25px;
+    padding: 15px;
+    text-align: justify;
+}
+
+footer{
+    border-bottom: solid 4px rgb(255, 120, 16);
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+#foot{
+    background-color: #a9891d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px 10px 20px;
+    color: white;
+}
+#foot h3{
+    margin: 5px;
+    text-align: center;
+    font-weight: bolder;
+}
+#foot ul{
+    list-style: none;
+}
+#foot ul li{
+    line-height: 25px;
+}
+#foot #redes #ulp{
+    columns: 2;
+ }
+#foot a{
+    color: inherit;
+    text-decoration: none;
+    transition-duration: 0.3s;
+}
+#foot a:hover{
+    background-color: rgba(0, 72, 255, 0.872);
+    color: rgb(253, 240, 212);
+    padding: 5px;
+    border-radius: 4px;
+}
+footer p{
+    background-color: rgba(51, 78, 255, 0.79);
+    padding: 14px;
+    color: white;
+    text-align: center;
+}
+#foot #inf{
+    width: 350px;
+    padding: 5px;
+    text-align: center;
+} 

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="logo/Black and Gold Elegant favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="reserva.css">
+    <title>Espaço Lara | Reserva</title>
+</head>
+<body>
+    <section id="main">
+        <header>
+            <nav>
+                <div id="logo">
+                    <img src="logo/Black and Gold Elegant Hotel Logo.png" alt="logo do hotel">
+                    <span>
+                        Espaço<br>Lara
+                    </span>
+                </div>
+                <ul>
+                    <li><a href=index.html>Home</a></li>
+                    <li><a href="hospedagen 1.html">Hospedagem</a></li>
+                    <li><a href="serviços.html">Serviços</a></li>
+                    <li><a href="contato.html">Contate-nos</a></li>
+                    <li><a href="sobre.html">Sobre nós</a></li>
+                </ul>
+            </nav>
+        </header>
+    </section>
+    <h1>FAÇA JÁ A SUA RESERVA</h1>
+    <div class="fio2"></div>
+    <div id="formulario">
+        <form>
+            <div id="div_nome">
+                <p>
+                    <label for="pnome">NOME</label><br>
+                    <input type="text" id="pnome" placeholder="Nome" required>
+                </p>
+                <p>
+                    <label for="unome">APELIDO</label><br>
+                    <input type="text" name="Unome" id="unome" placeholder="Apelido">
+                </p>
+            </div>
+            <div id="mess">
+                <label for="imel">EMAIL</label><br>
+                <input type="email" placeholder="Endereço de email" required><br>
+                <div id="numeros">
+                    <div>
+                        <label for="N_quartos">QUARTOS</label><br>
+                        <input type="number" id="N_quartos" name="N_quartos" value="1">
+                    </div>
+                    <div>
+                        <label for="N_adultos">ADULTOS</label><br>
+                        <input type="number" id="N_adultos" name="N_adultos" value="1">
+                    </div>
+                    <div>
+                        <label for="N_crianças">CRIANÇAS</label><br>
+                        <input type="number" id="N_crianças" name="N_crianças" value="0">
+                    </div>
+                    <div>
+                        <label for="noites">NOITES</label>
+                        <select name="noites" id="noites">
+                            <option value="1">Uma</option>
+                            <option value="2">Duas</option>
+                            <option value="3">Três</option>
+                            <option value="7">1 Semana</option>
+                            <option value="14">2 Semanas</option>
+                            <option value="30">1 Mês</option>
+                        </select>
+                    </div>
+                </div>
+                <label for="quartos">ESCOLHA O TIPO DE QUARTO</label><br>
+                <select id="quartos" name="quartos"> 
+                    <option value="qindividual">QUARTO INDIVIDUAL STANDARD</option> 
+                    <option value="qduplo">QUARTO DUPLO STANDARD</option> 
+                    <option value="qtwin">QUARTO TWIN STANDARD</option> 
+                    <option value="q_sjunior">SUITE JÚNIOR</option> 
+                    <option value="q_ssenior">SENIOR SUITE</option>
+                    <option value="q_sterraço">SUITE TERRAÇO</option>
+                </select>
+                <label for="serviços">ESCOLHA OUTROS SERVIÇOS</label><br>
+                <select id="serviços" name="serviços">
+                    <option value="todos">TODOS OS SERVIÇOS</option> 
+                    <option value="piscina">PISCINA</option> 
+                    <option value="restaurante">RESTAURANTE</option> 
+                    <option value="ginásio">GINÁSIO</option> 
+                    <option value="limpeza">LIMPEZA</option>
+                    <option value="restaurante_ginásio_limpeza">RESTAURANTE, GINÁSIO E LIMPEZA</option> 
+                    <option value="piscina_restaurante">PISCINA E RESTAURANTE</option>
+                    <option value="piscina_restaurante_limpeza">PISCINA, RESTAURANTE E LIMPEZA</option>
+                </select>
+                <input type="submit" value="ENVIAR" id="botao">
+            </div>
+        </form>
+    </div>
+    <section id="obs">
+        <p>
+            OBS: O pagamento e demais exigências só é feito no acto de chegada
+        </p>
+    </section>
+    <footer>
+        <div id="foot">
+            <div id="inf">
+                <h3>INFORMAÇÕES</h3>
+                    <ul>
+                        <li>Olá somos o hotel Espaço Lara avaliado em 3 estrelas.  uma ótima opção para se ospedar, ou para passar umas lindas férias e oproveitar as maravilhas que Angola pode oferecer.
+                    </ul>
+            </div>
+            <div id="redes">
+                <h3>Redes Sociais</h3>
+                <ul id="ulp">
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Tik Tok</a></li>
+                    <li><a href="#">Linkedln</a></li>
+                </ul>
+                <h3>Morada</h3>
+                <ul>
+                    <li>Largo da Mainga.Luanda,Angola</li>
+                </ul>
+            </div>
+            <div id="contacto">
+                <h3>Contactos</h3>
+                <ul>
+                    <li>+244 943496425</li>
+                    <li>+244 923267667</li>
+                    <li>Email: hotelEspaçoLara7@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+         <p>Direitos de autor &copy; 2025 Hotel Espaço Lara Luanda. Todos os direitos reservados.</p>   
+    </footer>
+</body>
+</html>

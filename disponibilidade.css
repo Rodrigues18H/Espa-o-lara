@@ -1,0 +1,206 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-image: linear-gradient(to right, rgb(123, 122, 116),rgb(172, 172, 162), rgba(193, 189, 170, 0.856));
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: #8a90fa49;
+    width: 100%;
+    padding: 3px;
+    box-sizing: border-box;
+    border-bottom: solid 3px rgba(241, 112, 13, 0.887);
+}
+header nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+img{
+    border-radius: 50px;
+    margin-right: 10px;
+} 
+nav > #logo{
+    font-size: 38px;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgba(255, 229, 83, 0.896);
+    margin: 3px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+}
+nav > ul{
+    list-style: none;
+}
+nav > ul > li{
+    display: inline-block;
+}
+nav > ul > li > a{
+    text-decoration: none;
+    padding: 10px;
+    margin: 3px;
+    border-radius: 9px;
+    transition-duration: 0.8s;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav > ul > li >a:hover{
+    background-color: rgba(0, 106, 255, 0.734);
+    color: rgb(249, 231, 152);
+} 
+h1{
+    text-align: center;
+    font-weight: normal;
+    font-size: 40px;
+    padding: 7px;
+    margin-top: 35px;
+    color: white;
+}
+.data-selecionada{
+    color: white;
+    font-size: 18px;
+    margin: 0 auto 12px;
+    text-align: center;
+}
+
+.h22{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 33px;
+    text-align: center;
+    margin: 10px;
+    margin-top: 38px;
+    color: rgb(52, 52, 52);
+}
+.fio2{
+    width: 350px;
+    border: solid 1px rgba(250, 162, 74, 0.76);
+    margin: auto;
+    margin-top: 8px;
+    margin-bottom: 20px; 
+}
+.fio{
+    width: 130px;
+    border: solid 1px rgba(250, 162, 74, 0.76);
+    margin: auto;
+    margin-bottom: 20px;
+}
+ul{
+    line-height: 23px;
+    list-style-type: '\2714\00A0\00A0';
+    list-style-position: inside;
+    line-height: 30px;
+}
+.listas{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 20px;
+    color: rgb(35, 35, 35);
+}
+.quarto{
+    background-color: rgb(255, 252, 234);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 95%;
+    margin: 5px auto;
+    padding: 3px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 3px;
+    box-shadow: 0px 0px 4px 0px rgb(52, 52, 52);
+}
+.quarto .texto{
+    margin: 5px;
+    padding: 10px;
+}
+.quarto .texto p{
+    text-align: center;
+    color: rgb(35, 35, 35);
+    line-height: 25px;
+}
+.quarto img{
+    width: 660px;
+    height: 490px;
+    margin-bottom: 0px;
+    border-radius: 0%;
+}
+.links_de_quartos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.links_de_quartos p{
+    margin: 10px;
+}
+.links_de_quartos a{
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    border: 1px solid rgba(229, 157, 23, 0.906);
+    transition-duration: 0.6s;
+    margin: 10px;
+    margin-top: 10px;
+    margin-bottom: 7px;
+}
+.links_de_quartos a:hover{
+    color: white;
+    background-color: rgba(27, 99, 255, 0.8);
+}
+
+footer{
+    border-bottom: solid 4px rgb(255, 120, 16);
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+#foot{
+    background-color: #a9891d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px 10px 20px;
+    color: white;
+}
+#foot h3{
+    margin: 5px;
+    text-align: center;
+    font-weight: bolder;
+}
+#foot ul{
+    list-style: none;
+}
+#foot #redes #ulp{
+   columns: 2;
+}
+#foot ul li{
+    line-height: 25px;
+}
+#foot a{
+    color: inherit;
+    text-decoration: none;
+    transition-duration: 0.3s;
+}
+#foot a:hover{
+    background-color: rgba(22, 83, 236, 0.818);
+    color: rgb(253, 240, 212);
+    padding: 5px;
+    border-radius: 4px;
+}
+footer p{
+    background-color: rgba(51, 78, 255, 0.79);
+    padding: 14px;
+    color: white;
+    text-align: center;
+}
+#foot #inf{
+    width: 350px;
+    padding: 5px;
+    text-align: center;
+} 
